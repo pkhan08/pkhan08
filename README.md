@@ -33,8 +33,8 @@
 
 | Category | Technologies & Tools |
 | :--- | :--- |
-| **Languages** | `Python`, `Java`, `C++`, `JavaScript`, `SQL`, `HTML5`, `CSS3` |
-| **Cloud & DevOps** | `AWS (EC2, IAM, Architecture)`, `Docker`, `Azure` |
+| **Languages** | `Python`, `Java`,`JavaScript`, `SQL`, `HTML5`, `CSS3` |
+| **Cloud & DevOps** | `AWS (EC2, IAM, Architecture)`, `Docker`, `Azure`, `Linux(Ubuntu,Fedora,Kali)` |
 | **Data & Analytics** | `Pandas`, `scikit-learn`, `Power BI`, `Data Structures & Algorithms (DSA)` |
 | **Version Control & CI/CD** | `Git`, `GitHub Actions`, `SSH Workflows`, `Jira`, `Asana` |
 | **Software & Engines** | `Android Studio`, `Unity (C#)`, `VS Code` |
