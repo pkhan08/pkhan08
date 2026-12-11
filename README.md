@@ -78,8 +78,8 @@
 ---
 
 ### Connect and Collaborate
-- **portfolio:** https://pkhan0823.github.io/my-portfolio/
-- **GitHub:** [@pkhan0823](https://github.com/pkhan0823)
+- **portfolio:** https://pkhan08.github.io/my-portfolio/
+- **GitHub:** [@pkhan08](https://github.com/pkhan0823)
 - **LinkedIn:** [Parwez Khan](https://www.linkedin.com/in/parwez-khan-b43a68373)
 - **Direct Mail:** `pk08parwez@gmail.com`
 
